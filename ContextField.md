@@ -1,5 +1,3 @@
-# ContextField
-
 ```jsx
 var ContextField = React.createClass({
 
