@@ -1,5 +1,3 @@
-# Checkbox
-
 ```jsx
 var booleanSchema = {
   isValid(val) {
